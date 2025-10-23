@@ -1,1 +1,3 @@
 # Patient Satisfaction Surveys
+
+This project implements a blockchain-based feedback platform for healthcare providers to collect and analyze patient satisfaction data. The smart contract handles survey creation, response submission with 1-5 ratings, and real-time analytics calculation using Clarity maps for efficient data storage. Survey creators can distribute questionnaires, collect anonymous feedback, and access aggregated metrics like average ratings and response counts. Built with proper validation to ensure data integrity - patients can only submit one response per survey, and ratings are constrained to valid ranges. The system leverages principal-based authentication to track survey ownership while maintaining respondent privacy through decentralized storage.
